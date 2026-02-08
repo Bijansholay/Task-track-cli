@@ -1,0 +1,24 @@
+{
+  "name": "task-cli",
+  "version": "1.0.0",
+  "description": "Help you manage your tasks efficiently and swiftly.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "task-cli": "nodemon index.js"
+  },
+  "author": "natech",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "node": "^25.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bijansholay/Task-track-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Bijansholay/Task-track-cli/issues"
+  },
+  "homepage": "https://github.com/Bijansholay/Task-track-cli#readme"
+}
